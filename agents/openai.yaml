@@ -1,7 +1,7 @@
 interface:
   display_name: "AI KHUSAINOV Club"
-  short_description: "Найти разбор клуба и применить его в работе"
-  default_prompt: "Используй $ai-khusainov-club и подбери свежий разбор для моей задачи с примером проверки."
+  short_description: "Войти в приложение клуба и найти разбор для бизнеса"
+  default_prompt: "Используй $ai-khusainov-club, проверь мой доступ в моём браузере и, если клуб открыт, найди разбор для моей задачи."
 
 dependencies:
   tools:
