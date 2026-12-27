@@ -1,0 +1,12 @@
+interface:
+  display_name: "AI KHUSAINOV Club"
+  short_description: "Найти разбор клуба и применить его в работе"
+  default_prompt: "Используй $ai-khusainov-club и подбери свежий разбор для моей задачи с примером проверки."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "ai-khusainov-club"
+      description: "Разборы и обновления клуба"
+      transport: "streamable_http"
+      url: "https://aikhusainov.ru/join/mcp"
